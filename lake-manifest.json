@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "url": "https://github.com/GhostDriftTheory/beacon-finite-closure-economics.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "0451ddcdfe8bf546e85adfd5b2c7150aa3a0fb18",
+      "name": "beacon_finite_closure_economics",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "0451ddcdfe8bf546e85adfd5b2c7150aa3a0fb18",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/GhostDriftTheory/responsibility-os-foundations.git",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "7c3f08d5abd07ee00b5f48ae2601386923302387",
+      "name": "\u00abresponsibility-os-mathematical-foundations\u00bb",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "7c3f08d5abd07ee00b5f48ae2601386923302387",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "beacon_comparative_study_2026",
+  "lakeDir": ".lake"
+}

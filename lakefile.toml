@@ -1,0 +1,18 @@
+name = "beacon_comparative_study_2026"
+defaultTargets = ["ComparativeStudy"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "responsibility-os-mathematical-foundations"
+git = "https://github.com/GhostDriftTheory/responsibility-os-foundations.git"
+rev = "7c3f08d5abd07ee00b5f48ae2601386923302387"
+
+[[require]]
+name = "beacon_finite_closure_economics"
+git = "https://github.com/GhostDriftTheory/beacon-finite-closure-economics.git"
+rev = "0451ddcdfe8bf546e85adfd5b2c7150aa3a0fb18"
+
+[[lean_lib]]
+name = "ComparativeStudy"
