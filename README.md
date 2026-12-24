@@ -8,7 +8,17 @@
 
 株式会社AIアシュアランス / AI Assurance, Inc.
 
-[研究レポート全文](Beacon_Finite_Closure_Mathematical_Framework.md) · [統合形式証明](ComparativeStudy.lean) · [参照文献一覧](#参照文献) · [再現方法](#再現方法)
+[研究レポート全文](Beacon_Finite_Closure_Mathematical_Framework.md) · [目的起点の統合保証・UK AISI向け比較研究（EN）](PURPOSE_GROUNDED_ASSURANCE_REVIEW.md) · [統合形式証明](ComparativeStudy.lean) · [参照文献一覧](#参照文献) · [再現方法](#再現方法)
+
+## 2026-12-24：Beacon×有限閉包の統合比較とUK AISIへの研究提案
+
+**保証の質は、保証項目の数だけでなく、本来の保証目的に合っているか、必要な証拠がそろえば判断を閉じられるかで決まる。**
+
+AI-GRACE・Proof-Carrying Contracts（PC²）などを強い統合技術として精査し、目的の妥当性から観測の要否・有限閉包・変更後の再評価・独立検証への接続を比較した。調査対象の公開成果では、この全接続の同等な実証を確認できていない。ただし当社公開数理も外部から認定された目的を前提としており、目的認定からの全工程の優位性は今後の比較実証課題である。
+
+UK AISIが2026年12月10日に公表した[技術的ベストプラクティスの討議文書](https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices)に対応し、既公開の数理・合成実証と第三者評価方法を整理した。未解決の安全上の論点や必要な検査を省略せず、保証の自己目的化と不必要な反復を抑えるための研究提案である。AISIによる承認・安全認証を意味しない。
+
+**[English technical review — comparative findings, published evidence, and a proposed UK AISI-oriented evaluation](PURPOSE_GROUNDED_ASSURANCE_REVIEW.md)**
 
 ## 本研究が明らかにしたこと
 
@@ -143,13 +153,14 @@ GitHub Actionsも同じ完全検証入口を呼び、結果をartifactに保存�
 4,587,520件は有限参照タプルの照合であり、任意の実資格・実証拠・受領処理に対する新たな一般証明ではない。一般命題は各証明の量化範囲で評価する。検査件数を学術的価値や保証確率に換算しない。
 
 <details>
-<summary>コンパクトな公開構成（9ファイル）</summary>
+<summary>コンパクトな公開構成（10ファイル）</summary>
 
-公開ファイルは**9個（うちGitHub Actions設定1個）**。詳細な再現ソース32ファイルはレポートの折り畳み付録に収録し、検証時に自動展開する。
+公開ファイルは**10個（うちGitHub Actions設定1個）**。詳細な再現ソース32ファイルはレポートの折り畳み付録に収録し、検証時に自動展開する。
 
 | ファイル | 役割 |
 |---|---|
 | `README.md` | 目的、貢献、比較、再現方法 |
+| `PURPOSE_GROUNDED_ASSURANCE_REVIEW.md` | 目的起点の統合比較、公開済み数理との対応、UK AISI向け評価提案（英語） |
 | `Beacon_Finite_Closure_Mathematical_Framework.md` | 研究レポート全文、証明、固定参照、再現ソース、実行記録 |
 | `ComparativeStudy.lean` | 生成依存・固定原点・局所更新・受領・責任保存の統合形式証明 |
 | `verify.py` | 完全検証と有限検査の共通入口 |
